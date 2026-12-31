@@ -1,0 +1,27 @@
+#(=> Strype:1:std
+'''This is the default Strype starter project'''
+#(=> Section:Imports
+#(=> Disabled:from random import randint 
+#(=> Section:Definitions
+#(=> Section:Main
+#(=> Disabled:money  = 5 
+#(=> Disabled:again  = True 
+#(=> Disabled:while again  :
+#(=> Disabled:    number  = randint(1,6) 
+#(=> Disabled:    if number == 6  :
+#(=> Disabled:        money  = money + 6 
+#(=> Disabled:    else :
+#(=> Disabled:        money  = money - 1 
+#(=> Disabled:    print("You rolled a",number) 
+#(=> Disabled:    print("You have",money,"pounds") 
+#(=> Disabled:    answer  = input("Again? (y/n) ") 
+#(=> Disabled:    if answer != "y"  :
+#(=> Disabled:        again  = False 
+#(=> Disabled:print("You have",money,"pounds") 
+#(=> Disabled:if money > 5  :
+#(=> Disabled:    print("You made",money - 5,"profit") 
+#(=> Section:Testing
+def test_my_code ( ) :
+    '''Add assert statements to test your code'''
+    pass
+#(=> Section:End
