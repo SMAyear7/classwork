@@ -22,20 +22,15 @@ while True  :
     shark.turn(randint(-5,5)) 
     pace() 
     if key_pressed("left")  :
-        fish.turn(-5) 
+        pass
     if key_pressed("right")  :
-        fish.turn(5) 
+        pass
     if fish.is_at_edge()  :
-        fish.turn(180) 
+        pass
     if shark.is_at_edge()  :
-        shark.turn(20) 
+        pass
     if shark.is_touching(fish)  :
-        shark.say_for("FOOD",2,30) 
-        lives  = lives + 1 
-        fish.remove() 
-        set_background("DarkRed") 
+        pass
     if key_pressed("r")  :
-        fish.re_add() 
-        fish.say_for("Round" + str(lives),2) 
-        set_background("LightBlue") 
+        pass
 #(=> Section:End
